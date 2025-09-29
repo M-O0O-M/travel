@@ -248,7 +248,7 @@ export default function AboutPage() {
                 className="w-64 px-4 py-2 mb-4 border-t-0 border-l-0 border-r-0 border-b border-gray-400 text-center focus:outline-none focus:border-gray-700 bg-transparent"
               />
               <br />
-              <a href="mailto:hello@tripislife.com" className="text-gray-600 hover:text-gray-800">
+              <a href="mailto:hello@trip.com" className="text-gray-600 hover:text-gray-800">
                 email us
               </a>
             </div>
